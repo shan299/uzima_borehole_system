@@ -42,12 +42,6 @@ There is no separate Billing Staff role. Branch Staff perform billing and paymen
 8. Immediately create another Administrator account with a strong password, verify that it can sign in, then deactivate or delete the starter account.
 9. Open **Billing and Computation Module** and use **Manage rates** to replace every KES 0.00 placeholder with the company's approved charges before creating invoices.
 
-## Updating an existing database safely
-If you already imported an earlier version of the database, **do not import `schema.sql` again**. That file recreates the tables and will erase existing data. Instead:
-1. Open phpMyAdmin and select the `uzima_borehole` database.
-2. Open the **Import** tab.
-3. Import `upgrade_existing_database.sql` from this folder. It safely updates the payment-user relationship so an account can be deleted without deleting historical payment records.
-4. Replace the old application files with the updated files from this ZIP. Keep a backup of your existing project folder first.
 
 ## Account administration
 The Administrator can edit each account's username, role and branch assignment. To change a password, enter a new password in the account's **New password** field; leave it blank to keep the existing password. Passwords must contain at least 10 characters. The Administrator can also activate, deactivate or delete accounts. The system prevents deletion/deactivation of the last active Administrator and prevents an Administrator from deleting or demoting the account currently in use. When an account is deleted, historical payment records remain and show that the account was deleted.
