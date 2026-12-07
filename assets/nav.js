@@ -13,7 +13,7 @@
     const glyph = toggle.querySelector('.toggle-glyph');
     let collapsed = false;
 
-    try { collapsed = localStorage.getItem(storageKey) 'collapsed'; }
+    try { collapsed = localStorage.getItem(storageKey) === 'collapsed'; }
     catch (error) { /* Continue without persistence if storage is unavailable. */ }
 
     const setDesktopState = (isCollapsed) => {
