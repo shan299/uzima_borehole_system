@@ -17,7 +17,7 @@ function nav_link(string $file, string $label, string $current, string $icon = '
 </header>
 <div class="app-shell" id="app-shell">
   <aside class="sidebar" id="side-navigation">
-    <div class="sidebar-heading"><span class="nav-label">NAVIGATION</span><span class="nav-icon" aria-hidden="true">☷</span></div>
+    <div class="sidebar-heading"><span class="nav-label">NAVIGATION</span><span class="nav-icon" aria-hidden="true"></span></div>
     <?=nav_link('index.php','Dashboard',$currentPage,'⌂')?>
     <?php if ($navRole === 'Admin'): ?>
       <div class="nav-group <?=in_array($currentPage,['users.php','branches.php'],true)?'open':''?>">
